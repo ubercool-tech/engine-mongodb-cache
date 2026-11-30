@@ -1,0 +1,28 @@
+{
+  "name": "ubercool-tech/engine-mongodb-cache",
+  "description": "Simple Architecture Framework Cache Component MongoDB adaptor",
+  "type": "library",
+  "license": "MIT",
+  "autoload": {
+    "psr-4": {
+      "Engine\\Cache\\MongoDB\\": "src/"
+    }
+  },
+  "authors": [
+    {
+      "name": "Sergei Rybakov",
+      "email": "ubercool.tech@gmail.com"
+    }
+  ],
+  "require": {
+    "ubercool-tech/engine-core": "^2.0.1",
+    "ubercool-tech/engine-cache": "^1.0.1",
+    "ubercool-tech/engine-mongodb": "^1.0.1",
+    "ext-mongodb": "*"
+  },
+  "config": {
+    "allow-plugins": {
+      "php-http/discovery": true
+    }
+  }
+}
